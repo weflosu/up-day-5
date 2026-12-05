@@ -36,7 +36,7 @@
                     </div>
                     @enderror
                 </div>
-                <button type="submit" class="btn green">Авторизоваться</button>
+                <button type="submit" class="btn green form-control">Авторизоваться</button>
             </form>
         </div>
         <div class="col"></div>

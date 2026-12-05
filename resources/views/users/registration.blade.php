@@ -74,7 +74,7 @@
                     </div>
 
 
-                    <button type="submit" class="btn green">Зарегистрироваться</button>
+                    <button type="submit" class="btn green form-control">Зарегистрироваться</button>
                 </form>
         </div>
         <div class="col"></div>

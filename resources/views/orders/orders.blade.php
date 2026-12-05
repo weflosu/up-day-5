@@ -30,7 +30,7 @@
                             @if($order->review)
                                 {{ $order->review }}
                             @else
-                                <form method="post" action="{{ route('order.review', $order->id) }}">
+                                <form method="post" action="{{ route('order.review', $order->id) }}" >
                                     @csrf
                                     <input type="text" name="review" class="form-control form-control-sm">
                                     @error('review')
@@ -89,9 +89,9 @@
                                         @error('payment')<div class="invalid-feedback">{{ $message }}</div>@enderror
                                     </div>
                                 </div>
-                                <div class="modal-footer">
-                                    <button type="button" class="btn btn-outline-green " data-bs-dismiss="modal">Закрыть</button>
-                                    <button type="submit" class="btn green">Сохранить изменения</button>
+                                <div class="modal-footer m-auto">
+                                    <button type="button" class="btn btn-outline-green form-control" data-bs-dismiss="modal">Закрыть</button>
+                                    <button type="submit" class="btn green form-control">Сохранить изменения</button>
                                 </div>
                             </form>
                         </div>
