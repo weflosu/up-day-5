@@ -21,14 +21,14 @@
                         @auth()
                         @if(auth()->user()->isAdmin)
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="#">Панель администратора</a>
+                                <a class="nav-link active" aria-current="page" href="{{route('orders')}}">Панель администратора</a>
                             </li>
                         @endif
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Создание заявки</a>
+                            <a class="nav-link active" aria-current="page" href="{{route('createorder')}}">Создание заявки</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#">Мои заявки</a>
+                            <a class="nav-link" href="{{route('orders')}}">Мои заявки</a>
                         </li>
                             @endauth
                     </ul>
@@ -39,7 +39,7 @@
                         <a class="btn green me-2" aria-current="page" href="{{route('auth')}}">Авторизация</a>
                     </li>
                     <li class="nav-item">
-                        <a class="btn btn-outline-success" href="{{route('reg')}}">Регистрация</a>
+                        <a class="btn btn-outline-green" href="{{route('reg')}}">Регистрация</a>
                     </li>
                     @endguest
                     @auth()

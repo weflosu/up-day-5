@@ -5,3 +5,11 @@
     background-color: #28A745;
     color: #FFFFFF;
 }
+.btn-outline-green {
+    border: solid 1px #28A745;
+    color: #28A745;
+}
+.alert-success {
+    color: #FFFFFF;
+    background-color: #28A745;
+}

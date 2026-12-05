@@ -23,7 +23,7 @@ class UserController extends Controller
     {
         if (Auth::attempt($request->validated())) {
             $request->session()->regenerate();
-            return redirect()->route('reg')->with('success', 'Вы успешно зарегистрировались!');
+            return redirect()->route('reg')->with('success', 'Вы успешно авторизовались!');
         }
         return back()->with('error', 'Неверный логин или пароль');
     }
